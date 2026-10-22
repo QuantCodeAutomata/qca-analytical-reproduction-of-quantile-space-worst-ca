@@ -1,0 +1,46 @@
+{
+  "partA_kappa3": {
+    "gamma1_star": 0.9026345617240387,
+    "lambda1_star": 0.2774467343009005,
+    "R_star": 0.8323402029027016,
+    "mean_residual": -1.182546898945147e-13
+  },
+  "partA_mv_case": {
+    "sigma_phi": 3.000000000000001,
+    "R_star_model": 7.000000000000002,
+    "R_star_formula": 7.000000000000001,
+    "match": true
+  },
+  "partB": {
+    "c_dagger": 4.007823482932047,
+    "c_G": 3.3008532667077946,
+    "R_star_at_c35": 2.3023871435168815,
+    "regime": 1
+  },
+  "partC": {
+    "bar_c": 22.118384989723772,
+    "M_alpha": 33.0,
+    "R_star_case1": 11.944270324956682,
+    "R_star_case2": 11.866166783198727,
+    "R_star_case3": 11.858331437578261,
+    "case3_type": "3_interior"
+  },
+  "partD_central_moment": {
+    "cvxpy_R_star": 0.8943398418322634,
+    "analytical_R_star": 0.8942961653773829,
+    "diff": 4.367645488057015e-05,
+    "status": "optimal"
+  },
+  "partD_wasserstein_es": {
+    "cvxpy_R_star": 2.2896590225597526,
+    "analytical_R_star": 2.3023871435168815,
+    "diff": 0.01272812095712883,
+    "status": "optimal"
+  },
+  "partD_mv_es_band": {
+    "cvxpy_R_star": 11.857476779912862,
+    "analytical_R_star": 11.858331437578261,
+    "diff": 0.0008546576653998272,
+    "status": "optimal"
+  }
+}

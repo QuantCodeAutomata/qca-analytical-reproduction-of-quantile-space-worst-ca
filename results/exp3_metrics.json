@@ -1,0 +1,54 @@
+{
+  "PAV_tests": {
+    "already_monotone_err": 0.0,
+    "reversed_mean_err": 4.440892098500626e-16,
+    "weighted_random_monotone": true
+  },
+  "table2": {
+    "quantile_n80": {
+      "model": "Quantile",
+      "n": 80,
+      "outer_iters": 42,
+      "risk_value": 0.5773052837662265,
+      "stationarity_residual": 1.2182728910403728e-07,
+      "expected_iters": 60,
+      "expected_risk": 0.57730534,
+      "expected_residual": 2.94e-07
+    },
+    "density_n80": {
+      "model": "Density",
+      "n": 80,
+      "outer_iters": 86,
+      "risk_value": 0.7187073712835417,
+      "stationarity_residual": 2.2104376173892604e-07,
+      "expected_iters": 261,
+      "expected_risk": 0.71870715,
+      "expected_residual": 2.99e-07
+    },
+    "density_n160": {
+      "model": "Density",
+      "n": 160,
+      "outer_iters": 86,
+      "risk_value": 0.7187071873311103,
+      "stationarity_residual": 2.5443046891560073e-07,
+      "expected_iters": 261,
+      "expected_risk": 0.71870693,
+      "expected_residual": 2.98e-07
+    }
+  },
+  "cvxpy_comparison": {
+    "quantile_n80": {
+      "PAL_objective": 0.5773052837662265,
+      "cvxpy_objective": 0.5773051616058904,
+      "gap": 1.2216033606904375e-07,
+      "status": "optimal"
+    },
+    "density_n80": {
+      "PAL_objective": 0.7187073712835417,
+      "cvxpy_objective": 0.7187071500034861,
+      "gap": 2.2128005561228292e-07,
+      "status": "optimal"
+    }
+  },
+  "analytical_quantile_R": 0.5773502691896258
+}
